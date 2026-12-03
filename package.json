@@ -1,0 +1,14 @@
+{
+  "name": "taller-recepcion",
+  "version": "1.0.0",
+  "description": "App de recepción de vehículos para taller automotriz",
+  "main": "server.js",
+  "scripts": {
+    "start": "node --no-warnings server.js"
+  },
+  "engines": { "node": ">=22.13" },
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "express": "^4.21.2"
+  }
+}
