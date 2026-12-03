@@ -1,6 +1,6 @@
 {
-  "name": "Recepción de Vehículos - Taller",
-  "short_name": "Recepción",
+  "name": "MTC Garage - Recepción de Vehículos",
+  "short_name": "MTC Garage",
   "start_url": "/",
   "display": "standalone",
   "background_color": "#f3f4f6",

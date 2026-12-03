@@ -256,4 +256,17 @@ app.get('/fotos/:file', auth, (req, res) => {
 
 app.get('/api/statuses', (req, res) => res.json(STATUSES));
 
-app.listen(PORT, () => console.log(`App del taller funcionando en http://localhost:${PORT}`));
+app.listen(PORT, '0.0.0.0', () => {
+  const ips = Object.values(require('os').networkInterfaces()).flat()
+    .filter((i) => i && i.family === 'IPv4' && !i.internal).map((i) => i.address);
+  console.log('');
+  console.log('==============================================');
+  console.log('   MTC Garage - App de recepción funcionando');
+  console.log('==============================================');
+  console.log(`   En este computador:  http://localhost:${PORT}`);
+  for (const ip of ips) console.log(`   En los celulares:    http://${ip}:${PORT}`);
+  console.log('');
+  console.log('   (Los celulares deben estar en el WiFi del taller)');
+  console.log('   No cierres esta ventana mientras se use la app.');
+  console.log('==============================================');
+});

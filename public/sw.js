@@ -1,6 +1,6 @@
 // Service worker mínimo: permite instalar la app en el celular.
 // Siempre usa la red primero para tener datos actualizados.
-const CACHE = 'taller-v1';
+const CACHE = 'taller-v2';
 const SHELL = ['/', '/index.html', '/styles.css', '/app.js', '/icon.svg', '/manifest.json'];
 self.addEventListener('install', (e) => { e.waitUntil(caches.open(CACHE).then((c) => c.addAll(SHELL))); self.skipWaiting(); });
 self.addEventListener('activate', (e) => { e.waitUntil(caches.keys().then((ks) => Promise.all(ks.filter((k) => k !== CACHE).map((k) => caches.delete(k))))); self.clients.claim(); });

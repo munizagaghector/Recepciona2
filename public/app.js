@@ -2,7 +2,7 @@
    Todo el frontend está aquí: login, lista, formulario, detalle, usuarios. */
 
 // ================== Configuración editable ==================
-const TALLER_NOMBRE = 'Taller Automotriz';
+const TALLER_NOMBRE = 'MTC Garage';
 
 const INVENTARIO = [
   'Llaves del vehículo', 'Radio / Pantalla', 'Gata', 'Llave de rueda', 'Rueda de repuesto',
